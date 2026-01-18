@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Tag Details</title>
+</head>
+<body>
+    <fieldset>
+    <legend><b>Fast Tag Details</b></legend>    
+    <form action="/action.php">
+
+            Fast Tag Price:
+            <input type="text" value="₹ 500" readonly><br><br>
+
+            Vehicle Registration No.:
+            <input type="text" pattern="[A-Za-z0-9]+" title="Only alphabets and digits allowed" required><br><br>
+
+            RC Book Photo:
+            <input type="file" accept="image/*" required><br><br>
+
+            Age of Vehicle:
+            <input type="number" min="0" max="20" required><br><br>
+
+            Name of Owner:
+            <input type="radio" name="title">Mr
+            <input type="radio" name="title">Ms
+            <input type="radio" name="title">Mrs
+            <input type="text" pattern="[A-Za-z]+" title="Only Alphabets allowed" required><br><br>
+
+            Gender:
+            Male:<input type="radio" name="gender">
+            Female:<input type="radio" name="gender"><br><br>
+
+            Delivery Address:<br>
+            <textarea rows="2" cols="38" required></textarea><br><br>
+
+            City:
+            <input type="text" list="cities">
+            <datalist id="cities">
+                <option value="Anand"></option>
+                <option value="Ahmedabad"></option>
+                <option value="Vadodara"></option>
+                <option value="Surat"></option>
+            </datalist><br><br>
+
+            State:
+            <select>
+                <optgroup label="North">
+                    <option>Punjab</option>
+                    <option>Delhi</option>
+                    <option>J&K</option>
+                </optgroup>
+                <optgroup label="South">
+                    <option>Kerala</option>
+                    <option>Tamil Nadu</option>
+                    <option>Karnataka</option>
+                </optgroup>
+            </select><br><br>
+
+            Pincode:
+            <input type="text" pattern="[0-9]{6}" title="6 digits pincode" required><br><br>
+
+            Mobile No.:
+            <input type="text" pattern="[0-9]{10}" title="10 digits mobile number" required><br><br>
+
+            Email:
+            <input type="email" required><br><br>
+            <input type="reset" value="Reset the form"><br><br>
+            <input type="Submit" value="Submit the form"><br>
+            
+    </form>
+    </fieldset>
+</body>
+</html> 
+
